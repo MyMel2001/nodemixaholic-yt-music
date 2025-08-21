@@ -1,0 +1,75 @@
+/* === ENLARGE & CENTER SEARCH BAR === */
+ytmusic-search-box {
+  transform: scale(1.42);
+  margin: 30px auto !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+ytmusic-search-box input {
+  width: 100% !important;
+  align: center;
+}
+
+/* === KEEP SIDEBAR, REMOVE JUST PLAYLIST SECTION === */
+.yt-icon-shape.style-scope.yt-icon.ytSpecIconShapeHost {
+  width: 100%;
+  height: auto;
+}
+
+
+/* === REMOVE GUIDE-BASED LIBRARY === */
+ytmusic-guide-section-renderer:nth-of-type(2) {
+  display: none !important;
+}
+
+
+/* === REMOVE GUIDE DIVIDER === */
+#divider.style-scope.ytmusic-guide-section-renderer {
+  display: none !important;
+}
+
+/* === BUT ALSO REMOVE ALL SIDEBAR TEXT === */
+.title.style-scope.ytmusic-guide-entry-renderer {
+   display: none !important;
+}
+
+
+/* === REMOVE  === */
+.ytmusic-logo {
+  display: none !important;
+}
+
+/* === SIDEBAR WAPPER === */
+#guide-wrapper {
+  width: 34% !important;
+}
+
+/* === SIDEBAR GENERAL === */
+.style-scope.ytmusic-guide-entry-renderer {
+  width: 40% !important;
+}
+
+/* === SIDEBAR ICON === */
+.guide-icon {
+  width: 30% !important; 
+}
+
+/* === REMOVE PROFILE ICON BUTTON === */
+.settings-button.style-scope.ytmusic-nav-bar {
+  display: none !important;
+}
+
+/* === CATEGORIES REMOVED === */
+ytmusic-chip-cloud-renderer {
+  display: none !important;
+}
+
+/* === "MUSIC TO GET YOU STARTED" REMOVED === */
+ytmusic-carousel-shelf-renderer.style-scope.ytmusic-section-list-renderer.fullbleed:nth-of-type(1) {
+  display: none !important;
+}
+
+/* === PLAY/PAUSE TO RED === */
+#play-pause-button {
+  color: red;
+}
